@@ -1,6 +1,6 @@
 # Hi, I’m Refo 👋
 
-I’m a software engineer in Stockholm. I’ve worked on railway systems, and I build tools that make everyday routines easier, from studying five new words to finding out when a night train goes on sale.
+I’m a Senior Software Engineer in Stockholm. I’ve worked on railway systems, and I build tools that make everyday routines easier, from studying five new words to finding out when a night train goes on sale.
 
 [Portfolio](https://realr3fo.github.io/) · [LinkedIn](https://www.linkedin.com/in/refo-ilmiya/)
 
