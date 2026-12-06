@@ -4,6 +4,8 @@ I’m a software engineer in Stockholm. I’ve worked on railway systems, and I 
 
 [Portfolio](https://realr3fo.github.io/) · [LinkedIn](https://www.linkedin.com/in/refo-ilmiya/)
 
+[![Mipro Traingraph screenshot showing train paths between Helsinki and Leppävaara](https://raw.githubusercontent.com/realr3fo/mipro-traingraph/master/page.png)](https://github.com/realr3fo/mipro-traingraph)
+
 ## Selected projects
 
 - **[Word Steps](https://github.com/realr3fo/word-steps)** — An offline flashcard app for Swedish, Ukrainian, and Indonesian with five new words a day and spaced review.
